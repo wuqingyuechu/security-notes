@@ -1,0 +1,25 @@
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 敏感信息
+*.env
+*.pem
+*.key
+passwords.txt
+id_rsa
+id_rsa.pub
+
+# 工具输出/大文件
+*.nessus
+*.awvs
+*.zip
+*.7z
+*.rar
+*.mp4
+*.pcapng
+
+# 临时文件
+*.tmp
+*.log
